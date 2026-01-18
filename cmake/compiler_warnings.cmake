@@ -7,6 +7,15 @@ if(MSVC)
         /W4
         /permissive-
     )
+    # clang-cl specific warnings (Clang in MSVC compatibility mode)
+    if(CMAKE_CXX_COMPILER_ID STREQUAL "Clang")
+        target_compile_options(project_warnings INTERFACE
+            /W4
+            /permissive-
+            /we4013
+            /we4133
+        )
+    endif()
 else()
     target_compile_options(project_warnings INTERFACE
         -Wall
