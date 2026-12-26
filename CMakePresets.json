@@ -70,6 +70,12 @@
             "architecture": "x64"
         },
         {
+            "name": "msvc-vs2026",
+            "hidden": true,
+            "generator": "Visual Studio 18 2026",
+            "architecture": "x64"
+        },
+        {
             "name": "msvc-ninja",
             "hidden": true,
             "generator": "Ninja",
@@ -129,6 +135,24 @@
             "inherits": [
                 "base",
                 "msvc-vs",
+                "release"
+            ]
+        },
+        {
+            "name": "win-msvc-vs2026-debug",
+            "displayName": "Windows MSVC Debug (VS 2026 Generator)",
+            "inherits": [
+                "base",
+                "msvc-vs2026",
+                "debug"
+            ]
+        },
+        {
+            "name": "win-msvc-vs2026-release",
+            "displayName": "Windows MSVC Release (VS 2026 Generator)",
+            "inherits": [
+                "base",
+                "msvc-vs2026",
                 "release"
             ]
         },
@@ -245,6 +269,14 @@
         {
             "name": "win-msvc-vs-release",
             "configurePreset": "win-msvc-vs-release"
+        },
+        {
+            "name": "win-msvc-vs2026-debug",
+            "configurePreset": "win-msvc-vs2026-debug"
+        },
+        {
+            "name": "win-msvc-vs2026-release",
+            "configurePreset": "win-msvc-vs2026-release"
         },
         {
             "name": "win-msvc-ninja-debug",
